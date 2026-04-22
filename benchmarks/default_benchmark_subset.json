@@ -1,0 +1,23 @@
+{
+  "paths": {
+    "baseline_python": "/home/peter/Workspace/masters_project/real_build/venv-baseline/bin/python",
+    "modified_python": "/home/peter/Workspace/masters_project/real_build/venv-modified/bin/python",
+    "driver_script": "/home/peter/Workspace/masters_project/real_build/benchmarks/benchmark_driver_subset.py",
+    "case_script": "/home/peter/Workspace/masters_project/real_build/benchmarks/benchmark_case_subset.py",
+    "raw_output_csv": "/home/peter/Workspace/masters_project/real_build/benchmarks/results/comparison_raw_subset.csv",
+    "summary_output_csv": "/home/peter/Workspace/masters_project/real_build/benchmarks/results/comparison_summary_subset.csv"
+  },
+  "benchmark": {
+    "circuit_types": ["ghz_chain", "iser_vqe_pairwise"],
+    "qubits": [20, 50, 100],
+    "reps": [2, 4, 6],
+    "shots_list": [4096, 16384],
+    "repetitions": 20,
+    "initials": ["uniform"],
+    "last_layer": [true],
+    "measure_qubits_list": ["first2", "first4"],
+    "theta_range": 6.283185307179586,
+    "method": "matrix_product_state",
+    "base_seed": 1234
+  }
+}
